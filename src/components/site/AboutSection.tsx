@@ -21,7 +21,7 @@ const PROFILE_FACTS_EN = [
 const COPY = {
   de: {
     eyebrow: "Über ArchiKa",
-    h1: "Architektur digital gedacht.",
+    h1: "Externe Ausführungsplanung und BIM für Architekturbüros",
     intro:
       "ArchiKa unterstützt Architektur- und Planungsbüros remote und projektbezogen – bei Ausführungs- und Detailplanung, BIM/IFC in Archicad und BIMcloud, Scan-to-BIM und Visualisierung.",
     alt: "Kristiyana Prodanichina – Architektin, Leitung ArchiKa",
@@ -32,7 +32,7 @@ const COPY = {
   },
   en: {
     eyebrow: "About ArchiKa",
-    h1: "Architecture, thought through digitally.",
+    h1: "Outsourced construction documentation and BIM for architects",
     intro:
       "ArchiKa supports architecture and design practices remotely and on a project basis – with construction documentation and detailing, BIM/IFC in Archicad and BIMcloud, Scan-to-BIM and visualisation.",
     alt: "Kristiyana Prodanichina – architect, head of ArchiKa",

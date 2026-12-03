@@ -7,7 +7,7 @@ tags: Archicad, BIMcloud, Teamwork, Bürostandard
 
 Der **Umstieg auf Archicad 30** ist mehr als eine neue Installation: Bürovorlage, Bibliotheken, Übersetzer und laufende Teamwork-Projekte müssen mitziehen. In diesem Beitrag zeigen wir, was Graphisofts Migrationsleitfaden konkret vorgibt, in welcher Reihenfolge Sie vorgehen sollten und welche Fehler wir in der Praxis am häufigsten sehen.
 
-Was die neue Version inhaltlich bringt, haben wir in [Archicad 30 – was die neue Version für Planungsbüros bringt](/blog/2026-10-14-archicad-30-neuerungen-fuer-planungsbueros) zusammengefasst. Hier geht es nur um den Weg dorthin – also die **Archicad 30 Migration** im Büroalltag.
+Was die neue Version inhaltlich bringt, haben wir in [Archicad 30 Neuerungen: Was die neue Version für Planungsbüros bringt](/blog/2026-10-14-archicad-30-neuerungen-fuer-planungsbueros) zusammengefasst. Hier geht es nur um den Weg dorthin – also die **Archicad 30 Migration** im Büroalltag.
 
 ## Welche Projekte kann Archicad 30 öffnen?
 
@@ -74,7 +74,7 @@ Das Modell nicht, aber laut Graphisoft werden Projektprotokoll, Kommentare, Nach
 
 Der Umstieg auf Archicad 30 ist gut planbar, wenn Sie die Reihenfolge einhalten: Partner abfragen, Bürovorlage testen, Bibliotheken prüfen, dann Teamwork-Projekte migrieren. Die meisten Probleme entstehen nicht in der Software, sondern durch fehlende Abstimmung im Team oder mit Partnerbüros.
 
-Wenn Ihnen dafür im Büro gerade die Zeit fehlt, übernehmen wir das gern. Ein guter Einstieg ist eine klar abgegrenzte Aufgabe, zum Beispiel die Prüfung Ihrer Bürovorlage in Archicad 30 mit Testmigration eines Projekts und IFC-Testexport. Unsere [Leistungspakete](/ueber-uns#pakete) finden Sie auf der Seite Über uns; für eine Anfrage nutzen Sie bitte unser [Kontaktformular](/kontakt).
+Wenn Ihnen dafür im Büro gerade die Zeit fehlt, übernehmen wir das gern. Ein guter Einstieg ist eine klar abgegrenzte Aufgabe, zum Beispiel die Prüfung Ihrer Bürovorlage in Archicad 30 mit Testmigration eines Projekts und IFC-Testexport. Unsere [Leistungspakete](/ueber-uns#pakete) finden Sie auf der Seite Über uns; für eine Anfrage nutzen Sie bitte unser [Kontaktformular](/kontakt). Was dazu gehört, beschreiben wir auf der Seite [BIM- und IFC-Koordination](/leistungen/bim-ifc-koordination).
 
 ### Quellen
 

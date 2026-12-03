@@ -76,7 +76,7 @@ Ja, als Grundlage für Machbarkeit und Entwurf. Für die Ausführungsplanung sol
 
 Ein gutes Bestandsmodell entsteht nicht durch möglichst viele Punkte, sondern durch klare Vorgaben: Zweck, Detaillierungsgrad, Bürostandard und Übergabeformat. Wer diese Fragen vor dem Scan beantwortet, bekommt ein Modell, auf dem das Team direkt weiterplanen kann. Wie es danach mit Werk- und Detailplänen weitergeht, lesen Sie in [Ausführungsplanung auslagern: So gelingt es im Büro](/blog/2026-11-12-ausfuehrungsplanung-auslagern).
 
-Wenn bei Ihnen ein Umbau, eine Aufstockung oder eine Sanierung ansteht, senden Sie uns eine kurze Projektanfrage. Eine klar abgegrenzte erste Aufgabe aus einem laufenden Projekt – zum Beispiel das Bestandsmodell eines Geschosses aus Ihrer Punktwolke in Ihrem Archicad-Standard – ist ein risikoarmer Weg, die Zusammenarbeit zu testen. Unsere [Leistungspakete](/ueber-uns#pakete) finden Sie auf der Seite Über uns; für Ihre Anfrage nutzen Sie bitte unser [Kontaktformular](/kontakt). Nach Durchsicht Ihrer Unterlagen erhalten Sie ein verbindliches Angebot.
+Wenn bei Ihnen ein Umbau, eine Aufstockung oder eine Sanierung ansteht, senden Sie uns eine kurze Projektanfrage. Eine klar abgegrenzte erste Aufgabe aus einem laufenden Projekt – zum Beispiel das Bestandsmodell eines Geschosses aus Ihrer Punktwolke in Ihrem Archicad-Standard – ist ein risikoarmer Weg, die Zusammenarbeit zu testen. Unsere [Leistungspakete](/ueber-uns#pakete) finden Sie auf der Seite Über uns; für Ihre Anfrage nutzen Sie bitte unser [Kontaktformular](/kontakt). Nach Durchsicht Ihrer Unterlagen erhalten Sie ein verbindliches Angebot. Was wir dabei übernehmen, finden Sie auf der Seite [Scan-to-BIM: Bestandsmodell aus der Punktwolke](/leistungen/scan-to-bim).
 
 ### Quellen
 

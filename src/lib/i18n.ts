@@ -16,6 +16,9 @@ export const PAGE_PAIRS: ReadonlyArray<readonly [de: string, en: string]> = [
   ["/kontakt", "/en/contact"],
   ["/impressum", "/en/imprint"],
   ["/datenschutz", "/en/privacy"],
+  ["/leistungen/ausfuehrungsplanung", "/en/services/construction-documentation"],
+  ["/leistungen/bim-ifc-koordination", "/en/services/bim-ifc-coordination"],
+  ["/leistungen/scan-to-bim", "/en/services/scan-to-bim"],
 ];
 
 export function langFromPath(pathname: string): Lang {

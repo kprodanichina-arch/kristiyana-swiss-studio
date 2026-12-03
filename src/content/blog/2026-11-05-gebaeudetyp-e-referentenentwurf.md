@@ -21,7 +21,7 @@ Der Entwurf trägt den Titel „Entwurf eines Gesetzes zur Regelung des gesetzli
 - **Architekten- und Ingenieurverträge:** Die neuen Regeln sollen auch für sie gelten (laut Zusammenfassung von HOAI.de über § 650q BGB-E).
 - **Miet- und Kaufrecht** bleiben unverändert. Eine Evaluierung ist fünf Jahre nach Inkrafttreten vorgesehen.
 
-Öffentlich-rechtliche Anforderungen wie Standsicherheit oder Brandschutz bleiben unberührt – der Gebäudetyp E betrifft das Vertragsverhältnis, nicht die Bauordnung. Was der Gebäudetyp E grundsätzlich ist und wie sich das Vorhaben seit 2024 entwickelt hat, haben wir in [Gebäudetyp E – was Planungsbüros jetzt wissen sollten](/blog/2026-10-10-gebaeudetyp-e-was-planer-wissen-muessen) beschrieben.
+Öffentlich-rechtliche Anforderungen wie Standsicherheit oder Brandschutz bleiben unberührt – der Gebäudetyp E betrifft das Vertragsverhältnis, nicht die Bauordnung. Was der Gebäudetyp E grundsätzlich ist und wie sich das Vorhaben seit 2024 entwickelt hat, haben wir in [Gebäudetyp E: Grundlagen und die Rolle von BIM in der Planung](/blog/2026-10-10-gebaeudetyp-e-was-planer-wissen-muessen) beschrieben.
 
 ## Gebäudetyp E: Opt-in oder Opt-out – was ist der Unterschied?
 
@@ -73,7 +73,7 @@ Nach dem Entwurf sollen die Regeln auch für Architekten- und Ingenieurverträge
 
 Der Referentenentwurf zum Gebäudetyp E macht einfacheres Bauen vertraglich leichter – aber nur, wenn die Abweichungen sauber vereinbart, beschrieben und in der Planung abgebildet sind. Die Arbeit verschiebt sich damit in die Leistungsbeschreibung, die Ausführungs- und Detailplanung und die Modelldaten. Wir verfolgen das Verfahren weiter und aktualisieren diesen Beitrag, wenn es Neuigkeiten gibt.
 
-Wenn Sie in einem laufenden Projekt Unterstützung brauchen – etwa beim Hinterlegen vereinbarter Standards im Archicad-Modell oder bei Details der Ausführungsplanung – testen Sie die Zusammenarbeit mit einer klar abgegrenzten Aufgabe aus Ihrem Projekt. Unsere [Leistungspakete](/ueber-uns#pakete) finden Sie auf der Seite Über uns; für eine Anfrage nutzen Sie bitte unser [Kontaktformular](/kontakt).
+Wenn Sie in einem laufenden Projekt Unterstützung brauchen – etwa beim Hinterlegen vereinbarter Standards im Archicad-Modell oder bei Details der Ausführungsplanung – testen Sie die Zusammenarbeit mit einer klar abgegrenzten Aufgabe aus Ihrem Projekt. Unsere [Leistungspakete](/ueber-uns#pakete) finden Sie auf der Seite Über uns; für eine Anfrage nutzen Sie bitte unser [Kontaktformular](/kontakt). Was wir in der Ausführungsplanung übernehmen, finden Sie auf der Seite [Ausführungsplanung extern vergeben](/leistungen/ausfuehrungsplanung).
 
 *Dieser Beitrag dient der allgemeinen Information und ersetzt keine Rechtsberatung.*
 
