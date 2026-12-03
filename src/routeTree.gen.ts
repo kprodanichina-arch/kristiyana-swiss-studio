@@ -25,8 +25,14 @@ import { Route as EnFaqRouteImport } from './routes/en/faq'
 import { Route as EnImprintRouteImport } from './routes/en/imprint'
 import { Route as EnPrivacyRouteImport } from './routes/en/privacy'
 import { Route as EnProjectsRouteImport } from './routes/en/projects'
+import { Route as LeistungenAusfuehrungsplanungRouteImport } from './routes/leistungen/ausfuehrungsplanung'
+import { Route as LeistungenBimIfcKoordinationRouteImport } from './routes/leistungen/bim-ifc-koordination'
+import { Route as LeistungenScanToBimRouteImport } from './routes/leistungen/scan-to-bim'
 import { Route as EnBlogIndexRouteImport } from './routes/en/blog/index'
 import { Route as EnBlogSlugRouteImport } from './routes/en/blog/$slug'
+import { Route as EnServicesBimIfcCoordinationRouteImport } from './routes/en/services/bim-ifc-coordination'
+import { Route as EnServicesConstructionDocumentationRouteImport } from './routes/en/services/construction-documentation'
+import { Route as EnServicesScanToBimRouteImport } from './routes/en/services/scan-to-bim'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -108,6 +114,23 @@ const EnProjectsRoute = EnProjectsRouteImport.update({
   path: '/en/projects',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LeistungenAusfuehrungsplanungRoute =
+  LeistungenAusfuehrungsplanungRouteImport.update({
+    id: '/leistungen/ausfuehrungsplanung',
+    path: '/leistungen/ausfuehrungsplanung',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const LeistungenBimIfcKoordinationRoute =
+  LeistungenBimIfcKoordinationRouteImport.update({
+    id: '/leistungen/bim-ifc-koordination',
+    path: '/leistungen/bim-ifc-koordination',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const LeistungenScanToBimRoute = LeistungenScanToBimRouteImport.update({
+  id: '/leistungen/scan-to-bim',
+  path: '/leistungen/scan-to-bim',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const EnBlogIndexRoute = EnBlogIndexRouteImport.update({
   id: '/en/blog/',
   path: '/en/blog/',
@@ -116,6 +139,23 @@ const EnBlogIndexRoute = EnBlogIndexRouteImport.update({
 const EnBlogSlugRoute = EnBlogSlugRouteImport.update({
   id: '/en/blog/$slug',
   path: '/en/blog/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EnServicesBimIfcCoordinationRoute =
+  EnServicesBimIfcCoordinationRouteImport.update({
+    id: '/en/services/bim-ifc-coordination',
+    path: '/en/services/bim-ifc-coordination',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EnServicesConstructionDocumentationRoute =
+  EnServicesConstructionDocumentationRouteImport.update({
+    id: '/en/services/construction-documentation',
+    path: '/en/services/construction-documentation',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const EnServicesScanToBimRoute = EnServicesScanToBimRouteImport.update({
+  id: '/en/services/scan-to-bim',
+  path: '/en/services/scan-to-bim',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -134,9 +174,15 @@ export interface FileRoutesByFullPath {
   '/en/imprint': typeof EnImprintRoute
   '/en/privacy': typeof EnPrivacyRoute
   '/en/projects': typeof EnProjectsRoute
+  '/leistungen/ausfuehrungsplanung': typeof LeistungenAusfuehrungsplanungRoute
+  '/leistungen/bim-ifc-koordination': typeof LeistungenBimIfcKoordinationRoute
+  '/leistungen/scan-to-bim': typeof LeistungenScanToBimRoute
   '/blog/': typeof BlogIndexRoute
   '/en/': typeof EnIndexRoute
   '/en/blog/$slug': typeof EnBlogSlugRoute
+  '/en/services/bim-ifc-coordination': typeof EnServicesBimIfcCoordinationRoute
+  '/en/services/construction-documentation': typeof EnServicesConstructionDocumentationRoute
+  '/en/services/scan-to-bim': typeof EnServicesScanToBimRoute
   '/en/blog/': typeof EnBlogIndexRoute
 }
 export interface FileRoutesByTo {
@@ -154,9 +200,15 @@ export interface FileRoutesByTo {
   '/en/imprint': typeof EnImprintRoute
   '/en/privacy': typeof EnPrivacyRoute
   '/en/projects': typeof EnProjectsRoute
+  '/leistungen/ausfuehrungsplanung': typeof LeistungenAusfuehrungsplanungRoute
+  '/leistungen/bim-ifc-koordination': typeof LeistungenBimIfcKoordinationRoute
+  '/leistungen/scan-to-bim': typeof LeistungenScanToBimRoute
   '/blog': typeof BlogIndexRoute
   '/en': typeof EnIndexRoute
   '/en/blog/$slug': typeof EnBlogSlugRoute
+  '/en/services/bim-ifc-coordination': typeof EnServicesBimIfcCoordinationRoute
+  '/en/services/construction-documentation': typeof EnServicesConstructionDocumentationRoute
+  '/en/services/scan-to-bim': typeof EnServicesScanToBimRoute
   '/en/blog': typeof EnBlogIndexRoute
 }
 export interface FileRoutesById {
@@ -175,9 +227,15 @@ export interface FileRoutesById {
   '/en/imprint': typeof EnImprintRoute
   '/en/privacy': typeof EnPrivacyRoute
   '/en/projects': typeof EnProjectsRoute
+  '/leistungen/ausfuehrungsplanung': typeof LeistungenAusfuehrungsplanungRoute
+  '/leistungen/bim-ifc-koordination': typeof LeistungenBimIfcKoordinationRoute
+  '/leistungen/scan-to-bim': typeof LeistungenScanToBimRoute
   '/blog/': typeof BlogIndexRoute
   '/en/': typeof EnIndexRoute
   '/en/blog/$slug': typeof EnBlogSlugRoute
+  '/en/services/bim-ifc-coordination': typeof EnServicesBimIfcCoordinationRoute
+  '/en/services/construction-documentation': typeof EnServicesConstructionDocumentationRoute
+  '/en/services/scan-to-bim': typeof EnServicesScanToBimRoute
   '/en/blog/': typeof EnBlogIndexRoute
 }
 export interface FileRouteTypes {
@@ -197,9 +255,15 @@ export interface FileRouteTypes {
     | '/en/imprint'
     | '/en/privacy'
     | '/en/projects'
+    | '/leistungen/ausfuehrungsplanung'
+    | '/leistungen/bim-ifc-koordination'
+    | '/leistungen/scan-to-bim'
     | '/blog/'
     | '/en/'
     | '/en/blog/$slug'
+    | '/en/services/bim-ifc-coordination'
+    | '/en/services/construction-documentation'
+    | '/en/services/scan-to-bim'
     | '/en/blog/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -217,9 +281,15 @@ export interface FileRouteTypes {
     | '/en/imprint'
     | '/en/privacy'
     | '/en/projects'
+    | '/leistungen/ausfuehrungsplanung'
+    | '/leistungen/bim-ifc-koordination'
+    | '/leistungen/scan-to-bim'
     | '/blog'
     | '/en'
     | '/en/blog/$slug'
+    | '/en/services/bim-ifc-coordination'
+    | '/en/services/construction-documentation'
+    | '/en/services/scan-to-bim'
     | '/en/blog'
   id:
     | '__root__'
@@ -237,9 +307,15 @@ export interface FileRouteTypes {
     | '/en/imprint'
     | '/en/privacy'
     | '/en/projects'
+    | '/leistungen/ausfuehrungsplanung'
+    | '/leistungen/bim-ifc-koordination'
+    | '/leistungen/scan-to-bim'
     | '/blog/'
     | '/en/'
     | '/en/blog/$slug'
+    | '/en/services/bim-ifc-coordination'
+    | '/en/services/construction-documentation'
+    | '/en/services/scan-to-bim'
     | '/en/blog/'
   fileRoutesById: FileRoutesById
 }
@@ -258,9 +334,15 @@ export interface RootRouteChildren {
   EnImprintRoute: typeof EnImprintRoute
   EnPrivacyRoute: typeof EnPrivacyRoute
   EnProjectsRoute: typeof EnProjectsRoute
+  LeistungenAusfuehrungsplanungRoute: typeof LeistungenAusfuehrungsplanungRoute
+  LeistungenBimIfcKoordinationRoute: typeof LeistungenBimIfcKoordinationRoute
+  LeistungenScanToBimRoute: typeof LeistungenScanToBimRoute
   BlogIndexRoute: typeof BlogIndexRoute
   EnIndexRoute: typeof EnIndexRoute
   EnBlogSlugRoute: typeof EnBlogSlugRoute
+  EnServicesBimIfcCoordinationRoute: typeof EnServicesBimIfcCoordinationRoute
+  EnServicesConstructionDocumentationRoute: typeof EnServicesConstructionDocumentationRoute
+  EnServicesScanToBimRoute: typeof EnServicesScanToBimRoute
   EnBlogIndexRoute: typeof EnBlogIndexRoute
 }
 
@@ -378,6 +460,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnProjectsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/leistungen/ausfuehrungsplanung': {
+      id: '/leistungen/ausfuehrungsplanung'
+      path: '/leistungen/ausfuehrungsplanung'
+      fullPath: '/leistungen/ausfuehrungsplanung'
+      preLoaderRoute: typeof LeistungenAusfuehrungsplanungRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/leistungen/bim-ifc-koordination': {
+      id: '/leistungen/bim-ifc-koordination'
+      path: '/leistungen/bim-ifc-koordination'
+      fullPath: '/leistungen/bim-ifc-koordination'
+      preLoaderRoute: typeof LeistungenBimIfcKoordinationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/leistungen/scan-to-bim': {
+      id: '/leistungen/scan-to-bim'
+      path: '/leistungen/scan-to-bim'
+      fullPath: '/leistungen/scan-to-bim'
+      preLoaderRoute: typeof LeistungenScanToBimRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/en/blog/': {
       id: '/en/blog/'
       path: '/en/blog'
@@ -390,6 +493,27 @@ declare module '@tanstack/react-router' {
       path: '/en/blog/$slug'
       fullPath: '/en/blog/$slug'
       preLoaderRoute: typeof EnBlogSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/services/bim-ifc-coordination': {
+      id: '/en/services/bim-ifc-coordination'
+      path: '/en/services/bim-ifc-coordination'
+      fullPath: '/en/services/bim-ifc-coordination'
+      preLoaderRoute: typeof EnServicesBimIfcCoordinationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/services/construction-documentation': {
+      id: '/en/services/construction-documentation'
+      path: '/en/services/construction-documentation'
+      fullPath: '/en/services/construction-documentation'
+      preLoaderRoute: typeof EnServicesConstructionDocumentationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/en/services/scan-to-bim': {
+      id: '/en/services/scan-to-bim'
+      path: '/en/services/scan-to-bim'
+      fullPath: '/en/services/scan-to-bim'
+      preLoaderRoute: typeof EnServicesScanToBimRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -410,9 +534,16 @@ const rootRouteChildren: RootRouteChildren = {
   EnImprintRoute: EnImprintRoute,
   EnPrivacyRoute: EnPrivacyRoute,
   EnProjectsRoute: EnProjectsRoute,
+  LeistungenAusfuehrungsplanungRoute: LeistungenAusfuehrungsplanungRoute,
+  LeistungenBimIfcKoordinationRoute: LeistungenBimIfcKoordinationRoute,
+  LeistungenScanToBimRoute: LeistungenScanToBimRoute,
   BlogIndexRoute: BlogIndexRoute,
   EnIndexRoute: EnIndexRoute,
   EnBlogSlugRoute: EnBlogSlugRoute,
+  EnServicesBimIfcCoordinationRoute: EnServicesBimIfcCoordinationRoute,
+  EnServicesConstructionDocumentationRoute:
+    EnServicesConstructionDocumentationRoute,
+  EnServicesScanToBimRoute: EnServicesScanToBimRoute,
   EnBlogIndexRoute: EnBlogIndexRoute,
 }
 export const routeTree = rootRouteImport

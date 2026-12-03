@@ -8,7 +8,7 @@ type Service = {
 
 const servicesDe: Service[] = [
   {
-    title: "BIM & digitale Planung",
+    title: "BIM & IFC-Koordination",
     description: "Archicad · IFC · Mengenermittlung",
     background: "rgba(221, 207, 183, 0.68)",
   },
@@ -18,7 +18,7 @@ const servicesDe: Service[] = [
     background: "rgba(246, 243, 235, 0.72)",
   },
   {
-    title: "Technische Planung",
+    title: "Ausführungs- & Detailplanung",
     description: "Grundrisse · Schnitte · Fassaden · Details",
     background: "rgba(201, 214, 195, 0.70)",
   },
@@ -31,7 +31,7 @@ const servicesDe: Service[] = [
 
 const servicesEn: Service[] = [
   {
-    title: "BIM & digital design",
+    title: "BIM & IFC coordination",
     description: "Archicad · IFC · Quantity take-off",
     background: "rgba(221, 207, 183, 0.68)",
   },
@@ -41,7 +41,7 @@ const servicesEn: Service[] = [
     background: "rgba(246, 243, 235, 0.72)",
   },
   {
-    title: "Technical design",
+    title: "Construction documentation",
     description: "Plans · Sections · Facades · Details",
     background: "rgba(201, 214, 195, 0.70)",
   },

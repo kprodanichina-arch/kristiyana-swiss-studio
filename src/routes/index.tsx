@@ -4,6 +4,7 @@ import { PageShell } from "@/components/site/PageShell";
 import { HeroSection } from "@/components/site/HeroSection";
 import { PageTeasers } from "@/components/site/PageTeasers";
 import { LeistungenStrip } from "@/components/site/LeistungenStrip";
+import { HomeBlogTeaser } from "@/components/site/HomeBlogTeaser";
 import { alternateLinks } from "@/lib/seo";
 
 export const Route = createFileRoute("/")({
@@ -69,6 +70,7 @@ function Index() {
     <PageShell>
       <HeroSection />
       <LeistungenStrip />
+      <HomeBlogTeaser />
       <PageTeasers />
     </PageShell>
   );

@@ -1,28 +1,32 @@
-import { useLang, localizePath } from "@/lib/i18n";
+import { useLang } from "@/lib/i18n";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 
 const itemsDe = [
   {
     title: "Ausführungs- & Detailplanung",
+    href: "/leistungen/ausfuehrungsplanung",
     text: "Grundrisse, Schnitte, Fassaden und Details bis zum Ausführungsprojekt (SIA-Phase 51/52 bzw. LPH 5) – nach Ihren Bürostandards.",
     image: "/images/leistungen/ausfuehrungsplanung-detail.webp",
     alt: "Symbolbild: Balkondetail mit Axonometrie und Schnitt",
   },
   {
     title: "BIM & IFC-Koordination",
+    href: "/leistungen/bim-ifc-koordination",
     text: "Modelle in Archicad und BIMcloud, geprüfte IFC-Übergabe an die Fachplaner.",
     image: "/images/leistungen/bim-ifc-modell.webp",
     alt: "Symbolbild: Explosionsdarstellung eines BIM-Modells mit Bauteilen und Haustechnik",
   },
   {
     title: "Scan-to-BIM & Bestandsmodellierung",
+    href: "/leistungen/scan-to-bim",
     text: "Vom Laserscan zum Bestandsmodell: Punktwolke in Archicad modelliert, IFC-klassifiziert und mit Scan-vs-BIM-Abweichungsanalyse.",
     image: "/images/leistungen/scan-to-bim-symbolbild.webp",
     alt: "Symbolbild: Punktwolke und BIM-Modell eines Mehrfamilienhauses",
   },
   {
     title: "Architekturvisualisierung",
+    href: "/projekte",
     text: "Fotorealistische Renderings für Präsentation, Wettbewerb und Vermarktung.",
     image: "/images/leistungen/visualisierung.webp",
     alt: "Symbolbild: Visualisierung eines Wohngebäudes mit Balkonen",
@@ -32,24 +36,28 @@ const itemsDe = [
 const itemsEn = [
   {
     title: "Construction documentation & detailing",
+    href: "/en/services/construction-documentation",
     text: "Plans, sections, facades and details through to construction documentation – to your office standards.",
     image: "/images/leistungen/ausfuehrungsplanung-detail.webp",
     alt: "Illustration: balcony detail with axonometric view and section",
   },
   {
     title: "BIM & IFC coordination",
+    href: "/en/services/bim-ifc-coordination",
     text: "Models in Archicad and BIMcloud, with checked IFC handover to your consultants.",
     image: "/images/leistungen/bim-ifc-modell.webp",
     alt: "Illustration: exploded view of a BIM model with building elements and MEP services",
   },
   {
     title: "Scan-to-BIM & as-built modelling",
+    href: "/en/services/scan-to-bim",
     text: "From laser scan to as-built model: point cloud modelled in Archicad, IFC-classified, with scan-vs-BIM deviation analysis.",
     image: "/images/leistungen/scan-to-bim-symbolbild.webp",
     alt: "Illustration: point cloud and BIM model of an apartment building",
   },
   {
     title: "Architectural visualisation",
+    href: "/en/projects",
     text: "Photorealistic renderings for presentations, competitions and marketing.",
     image: "/images/leistungen/visualisierung.webp",
     alt: "Illustration: visualisation of a residential building with balconies",
@@ -107,7 +115,7 @@ export function LeistungenStrip() {
         {items.map((item) => (
           <Link
             key={item.title}
-            to={localizePath("/projekte", lang)}
+            to={item.href}
             className="group flex flex-col border border-[rgba(32,32,29,0.14)] bg-background transition-colors hover:bg-black/[0.02]"
           >
             <div className="aspect-[3/2] w-full overflow-hidden bg-muted">

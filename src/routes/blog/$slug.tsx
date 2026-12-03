@@ -45,6 +45,7 @@ function BlogPostPage() {
   const splitAt = post.body.search(/\r?\n\s*\r?\n/);
   const firstBlock = splitAt === -1 ? post.body : post.body.slice(0, splitAt);
   const rest = splitAt === -1 ? "" : post.body.slice(splitAt).trimStart();
+  const cta = blogCta(post.slug, post.tags);
 
   return (
     <PageShell>
@@ -107,7 +108,15 @@ function BlogPostPage() {
             }}
           >
             <p>
-              <strong>Sie brauchen Unterstützung bei diesem Thema?</strong>{" "}
+              <strong>{cta.title}</strong> {cta.text}{" "}
+              {cta.href && (
+                <>
+                  <Link to={cta.href} className="underline underline-offset-4 hover:opacity-60">
+                    {cta.linkLabel}
+                  </Link>{" "}
+                  ·{" "}
+                </>
+              )}
               <Link to="/kontakt" className="underline underline-offset-4 hover:opacity-60">
                 Jetzt anfragen
               </Link>{" "}
@@ -145,4 +154,47 @@ function BlogPostPage() {
       </article>
     </PageShell>
   );
+}
+
+/** Kontextbezogener Hinweis im Beitrag: verlinkt die passende Leistungsseite. */
+function blogCta(slug: string, tags: string[]) {
+  const has = (t: string) => tags.some((x) => x.toLowerCase() === t.toLowerCase());
+  if (slug.includes("archicad-30")) {
+    return {
+      title: "Umstieg auf Archicad 30?",
+      text: "Wir prüfen Ihre Bürovorlage, migrieren ein Testprojekt und testen den IFC-Export mit Ihren Fachplanern.",
+      href: "/leistungen/bim-ifc-koordination",
+      linkLabel: "Zur Leistung BIM & IFC",
+    };
+  }
+  if (has("Scan-to-BIM")) {
+    return {
+      title: "Sie brauchen ein Bestandsmodell?",
+      text: "Aus Ihrer Punktwolke modellieren wir das Gebäude in Archicad – mit Bestandsplänen und IFC.",
+      href: "/leistungen/scan-to-bim",
+      linkLabel: "Zur Leistung Scan-to-BIM",
+    };
+  }
+  if (has("SIA") || has("SIA 400") || has("Ausführungsplanung") || has("Werkplanung")) {
+    return {
+      title: "Steht das Ausführungsprojekt an?",
+      text: "Wir übernehmen Werk- und Detailpläne in Ihrem Archicad-Standard.",
+      href: "/leistungen/ausfuehrungsplanung",
+      linkLabel: "Zur Leistung Ausführungsplanung",
+    };
+  }
+  if (has("IFC") || has("BIM-Koordination")) {
+    return {
+      title: "IFC-Übergabe prüfen lassen?",
+      text: "Wir prüfen Modell und IFC-Export, bevor er an die Fachplaner geht.",
+      href: "/leistungen/bim-ifc-koordination",
+      linkLabel: "Zur Leistung BIM & IFC",
+    };
+  }
+  return {
+    title: "Sie brauchen Unterstützung bei diesem Thema?",
+    text: "",
+    href: undefined as string | undefined,
+    linkLabel: "",
+  };
 }

@@ -7,7 +7,7 @@ tags: Archicad, IFC, OpenBIM, BIM-Koordination
 
 Der **Archicad 30 IFC-Export** kann Zonen und Morphs als **IfcSpatialZone** übergeben – und damit Bereiche, die sich nicht mit einem einzelnen Raum decken. In diesem Beitrag zeigen wir, was sich für die Übergabe an Fachplaner ändert, welche Einstellungen im Export-Übersetzer zählen und wie Sie die Übergabe testen, bevor das erste Projekt ins neue Release wechselt.
 
-Die allgemeinen Neuerungen der Version haben wir bereits in unserem Beitrag [Archicad 30 – was die neue Version für Planungsbüros bringt](/blog/2026-10-14-archicad-30-neuerungen-fuer-planungsbueros) zusammengefasst. Hier geht es nur um IFC.
+Die allgemeinen Neuerungen der Version haben wir bereits in unserem Beitrag [Archicad 30 Neuerungen: Was die neue Version für Planungsbüros bringt](/blog/2026-10-14-archicad-30-neuerungen-fuer-planungsbueros) zusammengefasst. Hier geht es nur um IFC.
 
 ## Was ist neu beim IFC-Export in Archicad 30?
 
@@ -56,7 +56,7 @@ Wenn mehrere Fachplaner mit unterschiedlichen Anforderungen beteiligt sind und i
 
 Mit Archicad 30 wird die Übergabe räumlicher Bereiche über IFC einfacher – aber nur, wenn Klassifizierung, Typ-Zuordnung und Eigenschaften im Büro sauber vorbereitet sind. Testen Sie den Export an einem kleinen Modell und stimmen Sie ihn mit Ihren Fachplanern ab, bevor ein Projekt migriert wird.
 
-Wenn Sie das nicht selbst aufsetzen möchten: Ein guter Einstieg ist eine klar abgegrenzte Aufgabe, zum Beispiel ein Modell-Check mit IFC-Testexport. Unsere [Leistungspakete](/ueber-uns#pakete) finden Sie auf der Seite Über uns; für eine Anfrage nutzen Sie bitte unser [Kontaktformular](/kontakt).
+Wenn Sie das nicht selbst aufsetzen möchten: Ein guter Einstieg ist eine klar abgegrenzte Aufgabe, zum Beispiel ein Modell-Check mit IFC-Testexport. Unsere [Leistungspakete](/ueber-uns#pakete) finden Sie auf der Seite Über uns; für eine Anfrage nutzen Sie bitte unser [Kontaktformular](/kontakt). Einen Überblick über unsere Leistungen rund um Modellprüfung und IFC-Übergabe finden Sie unter [BIM- und IFC-Koordination](/leistungen/bim-ifc-koordination).
 
 ### Quellen
 

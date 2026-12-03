@@ -14,7 +14,7 @@ export const Route = createFileRoute("/ueber-uns")({
   head: () =>
     pageHead(
       "/ueber-uns",
-      "Über uns & Leistungen | ArchiKa",
+      "Über uns & Leistungen: Ausführungsplanung und BIM | ArchiKa",
       "ArchiKa unterstützt Architekturbüros mit Ausführungsplanung, BIM, IFC-Koordination, Scan-to-BIM und Visualisierung – remote, nach SIA- und HOAI-Phasen.",
     ),
   component: UeberUnsPage,
