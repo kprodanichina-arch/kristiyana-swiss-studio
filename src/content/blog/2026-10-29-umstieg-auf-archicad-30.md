@@ -7,7 +7,7 @@ tags: Archicad, BIMcloud, Teamwork, Bürostandard
 
 Der **Umstieg auf Archicad 30** ist mehr als eine neue Installation: Bürovorlage, Bibliotheken, Übersetzer und laufende Teamwork-Projekte müssen mitziehen. In diesem Beitrag zeigen wir, was Graphisofts Migrationsleitfaden konkret vorgibt, in welcher Reihenfolge Sie vorgehen sollten und welche Fehler wir in der Praxis am häufigsten sehen.
 
-Was die neue Version inhaltlich bringt, haben wir in [Archicad 30 Neuerungen: Was die neue Version für Planungsbüros bringt](/blog/2026-10-14-archicad-30-neuerungen-fuer-planungsbueros) zusammengefasst. Hier geht es nur um den Weg dorthin – also die **Archicad 30 Migration** im Büroalltag.
+Was die neue Version inhaltlich bringt, haben wir in [Archicad 30 Neuerungen: Was die neue Version für Planungsbüros bringt](/blog/2026-10-14-archicad-30-neuerungen-fuer-planungsbueros) zusammengefasst. Hier geht es nur um den Weg dorthin – also die **Archicad 30 Migration** im Büroalltag. Wenn Sie Vorlage und Testmigration nicht selbst stemmen möchten, finden Sie unser Angebot auf der Seite [BIM- und IFC-Koordination für Archicad-Büros](/leistungen/bim-ifc-koordination).
 
 ## Welche Projekte kann Archicad 30 öffnen?
 
@@ -33,7 +33,7 @@ Ein Hinweis zu den Bibliotheken: Graphisoft unterscheidet klar zwischen der alte
 
 Öffnen Sie ein älteres Projekt mit einer alten Archicad-Bibliothek, erscheint eine Warnung. Über die Schaltfläche **Migrate Archicad Libraries** (englische Bezeichnung) lädt Archicad die *Monolith Migration Library*, aktualisiert die platzierten Objekte auf die jeweils neueste kompatible Version und entfernt die älteren Bibliotheksversionen. Die Migrationsbibliothek ist ein separater Download und wird nicht weiterentwickelt – ihr Inhalt entspricht laut Graphisoft der Bibliothek von Archicad 27.
 
-Typischer Stolperstein: eigene Büro-Objekte (GDL), die auf Teile der alten Bibliothek verweisen. Diese sollten Sie vor dem Umstieg auflisten und in einem Testprojekt prüfen. Bei uns hat sich bewährt, nach der Migration den Bibliotheksmanager auf fehlende Elemente zu kontrollieren, bevor jemand im Projekt weiterarbeitet.
+Typischer Stolperstein: eigene Büro-Objekte (GDL), die auf Teile der alten Bibliothek verweisen. Diese sollten Sie vor dem Umstieg auflisten und in einem Testprojekt prüfen. Bei uns hat sich bewährt, nach der Migration den Bibliotheksmanager auf fehlende Elemente zu kontrollieren, bevor jemand im Projekt weiterarbeitet. Wie Sie fehlende Elemente finden und Bibliotheken neu laden, zeigen wir in [Archicad Bibliothek fehlt: fehlende Elemente finden und laden](/blog/2026-12-10-archicad-bibliothek-fehlt).
 
 ## Teamwork-Projekt auf Archicad 30 migrieren: So läuft es
 
