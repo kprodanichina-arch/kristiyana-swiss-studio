@@ -50,7 +50,7 @@ For practices working on Swiss projects, the same template can also carry SIA 40
 
 ## How do you keep the template up to date?
 
-A template is never finished. Graphisoft's support article advises against simply migrating a template file from one Archicad version to the next, and against copying and pasting elements from other versions or files. Graphisoft's UK team describes the opposite discipline for its own UKI templates: they are reviewed and upgraded in line with each Archicad release. Graphisoft also recommends saving a project-specific copy of an online template, so a later template update does not change running projects.
+A template is never finished – and with Archicad 30 now out, this is the moment to review it. Graphisoft's most recent guidance points the same way: its UKI Template Guide (updated October 2026, with an Archicad 30 template guide) recommends that project templates are reviewed and upgraded with each annual Archicad release, and links to Graphisoft's template upgrade workflow guides. An older Graphisoft support article (last updated December 2025) adds a caution on how to do it: it advises against simply migrating a template file from one version to the next, and against copying and pasting elements from other versions or files – instead, it recommends importing attributes such as layers, materials, composites and profiles with the Attribute Manager. In practice that means: upgrade the template for every release, but rebuild it deliberately on the new version rather than just opening the old file and saving it again. Graphisoft also recommends saving a project-specific copy of an online template, so a later template update does not change running projects.
 
 What works for us:
 
@@ -71,7 +71,7 @@ What works for us:
 
 ### Common mistakes
 
-- Templates built in an old Archicad version and carried forward for years without review.
+- Templates built in an old Archicad version and simply re-saved in every new release without a proper review.
 - Graphic overrides created before classifications and properties were stable.
 - Translators changed in live projects but never fed back into the template.
 - Personal preferences stored in the template instead of the work environment.
