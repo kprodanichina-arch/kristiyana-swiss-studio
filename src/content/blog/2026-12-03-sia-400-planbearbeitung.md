@@ -33,7 +33,7 @@ Auch die Anforderungen an den **Plankopf** sind lokal geregelt. Zug verlangt zum
 
 Und die Einreichung ändert sich: Basel-Stadt kündigt auf seiner Website an, dass Baubewilligungsbegehren ab dem 1. Januar 2027 nur noch digital eingereicht werden können. Die Seite enthält derzeit aber auch noch den Hinweis, dass elektronisch eingereichte Pläne nicht akzeptiert werden – klären Sie den aktuellen Stand vor der Eingabe direkt mit dem Bau- und Gastgewerbeinspektorat.
 
-Für die Praxis heisst das: Die SIA 400 ist die Basis, massgebend für das Baugesuch (SIA-Phase 33 bzw. LPH 4) ist aber immer die Checkliste der jeweiligen Gemeinde oder des Kantons.
+Für die Praxis heisst das: Die SIA 400 ist die Basis, massgebend für das Baugesuch (SIA-Phase 33 bzw. LPH 4) ist aber immer die Checkliste der jeweiligen Gemeinde oder des Kantons. Wie das Baugesuch in die gesamte Projektierung mit Vorprojekt und Bauprojekt eingebettet ist, zeigen wir in [SIA-Phase 3 Projektierung: Vorprojekt, Bauprojekt, Baugesuch](/blog/2026-12-10-sia-phase-3-projektierung).
 
 ## Wie setzt man SIA 400 in Archicad um?
 
