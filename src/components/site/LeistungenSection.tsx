@@ -1,6 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import { useLang } from "@/lib/i18n";
 
+const SERVICE_LINKS: Record<string, { de: string; en: string }> = {
+  "01": { de: "/leistungen/ausfuehrungsplanung", en: "/en/services/construction-documentation" },
+  "02": { de: "/leistungen/bim-ifc-koordination", en: "/en/services/bim-ifc-coordination" },
+  "04": { de: "/leistungen/scan-to-bim", en: "/en/services/scan-to-bim" },
+};
+
 const servicesDe = [
   {
     number: "01",
@@ -309,6 +315,20 @@ export function LeistungenSection() {
                     >
                       {service.text}
                     </p>
+
+                    {SERVICE_LINKS[service.number] && (
+                      <a
+                        href={SERVICE_LINKS[service.number]?.[en ? "en" : "de"]}
+                        className="mt-4 inline-block underline underline-offset-4 transition-opacity hover:opacity-60"
+                        style={{
+                          fontFamily: "'Barlow Local', Arial, sans-serif",
+                          fontSize: "15px",
+                          color: "rgba(58, 58, 55, 0.88)",
+                        }}
+                      >
+                        {en ? "More about this service →" : "Mehr zu dieser Leistung →"}
+                      </a>
+                    )}
 
                     <div className="mt-6 flex flex-wrap gap-2">
                       {service.items.map((item, itemIndex) => (

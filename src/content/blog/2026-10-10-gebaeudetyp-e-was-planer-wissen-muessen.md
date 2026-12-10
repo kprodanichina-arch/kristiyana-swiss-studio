@@ -1,7 +1,7 @@
 ---
-title: Gebäudetyp E – was Planungsbüros jetzt wissen sollten
+title: Gebäudetyp E: Grundlagen und die Rolle von BIM in der Planung
 date: 2026-10-10
-excerpt: Einfacher bauen, ohne automatisch zu haften: Der Gebäudetyp E rückt näher. Was der aktuelle Stand bedeutet – und warum sauber dokumentierte Planung und BIM-Modelle dabei wichtiger werden.
+excerpt: Gebäudetyp E aus Sicht der Planung: was die Idee dahinter ist, warum vereinbarte Abweichungen sauber dokumentiert werden müssen und wie Sie sie im BIM-Modell abbilden.
 tags: Baurecht, Gebäudetyp E, BIM
 ---
 

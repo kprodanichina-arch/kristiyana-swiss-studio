@@ -108,6 +108,21 @@ function BlogPostPageEn() {
           >
             <p>
               <strong>Need support with this?</strong>{" "}
+              {post.tags.some((t) => /^(SIA|Technical Design)$/i.test(t)) ? (
+                <>
+                  <Link to="/en/services/construction-documentation" className="underline underline-offset-4 hover:opacity-60">
+                    Our construction documentation service
+                  </Link>{" "}
+                  ·{" "}
+                </>
+              ) : post.tags.some((t) => /^(IFC|BIM Coordination)$/i.test(t)) ? (
+                <>
+                  <Link to="/en/services/bim-ifc-coordination" className="underline underline-offset-4 hover:opacity-60">
+                    Our BIM & IFC coordination service
+                  </Link>{" "}
+                  ·{" "}
+                </>
+              ) : null}
               <Link to="/en/contact" className="underline underline-offset-4 hover:opacity-60">
                 Get in touch
               </Link>{" "}

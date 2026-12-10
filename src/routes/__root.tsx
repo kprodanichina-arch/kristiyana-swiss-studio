@@ -340,6 +340,31 @@ function GoogleAnalytics() {
   return null;
 }
 
+/**
+ * Klicks auf E-Mail-Links (mailto:) als GA-Ereignis messen.
+ * gtag existiert nur nach Cookie-Zustimmung – ohne Zustimmung wird nichts gesendet.
+ */
+function ContactClickTracking() {
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const onClick = (event: MouseEvent) => {
+      const target = event.target as Element | null;
+      const link = target?.closest?.('a[href^="mailto:"]');
+      if (!link) return;
+      const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+      if (typeof w.gtag === "function") {
+        w.gtag("event", "contact_email_click", {
+          link_url: link.getAttribute("href")?.split("?")[0],
+          page_path: window.location.pathname,
+        });
+      }
+    };
+    document.addEventListener("click", onClick, true);
+    return () => document.removeEventListener("click", onClick, true);
+  }, []);
+  return null;
+}
+
 function AnalyticsConsentBanner() {
   const [visible, setVisible] = useState(false);
   const en = useLang() === "en";
@@ -448,6 +473,7 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       <GoogleAnalytics />
+      <ContactClickTracking />
       <VercelAnalytics />
       <Outlet />
       <AnalyticsConsentBanner />

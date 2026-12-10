@@ -1,7 +1,7 @@
 ---
 title: SIA-Phasen und HOAI-Leistungsphasen im Vergleich
 date: 2026-11-19
-excerpt: SIA-Phasen und HOAI im Vergleich: Wie SIA 51/52 und LPH 5 zusammenpassen, wo die Reihenfolge abweicht und was das für die Ausführungsplanung heisst.
+excerpt: SIA-Phasen 1–6 mit allen Teilphasen im Überblick: wie sie den HOAI-Leistungsphasen entsprechen und warum das Ausführungsprojekt in der Schweiz anders läuft.
 tags: SIA, HOAI, Ausführungsplanung, Schweiz, Zusammenarbeit
 ---
 
@@ -48,6 +48,8 @@ Für die Ausführungsplanung hat das drei Folgen:
 - **Mehr Schnittstellen:** Angaben der Unternehmer (Systeme, Fabrikate, Montagepläne) fliessen direkt in die Pläne ein. Die Planung muss diese Informationen sauber übernehmen und Änderungen nachvollziehbar dokumentieren.
 - **Andere Begriffe:** «Werkplanung», «Ausführungsplanung» und «Ausführungsprojekt» werden teils synonym verwendet. Klären Sie, ob Detailpläne im Massstab 1:20 bis 1:1 dazugehören. In der HOAI nennt Anlage 10 für Gebäude ausdrücklich Ausführungs-, Detail- und Konstruktionszeichnungen, zum Beispiel im Massstab 1:50 bis 1:1.
 
+Was in den Teilphasen 31 bis 33 konkret entsteht und warum das Bauprojekt in der Schweiz die Grundlage der Ausschreibung ist, zeigen wir in [SIA-Phase 3 Projektierung: Vorprojekt, Bauprojekt, Baugesuch](/blog/2026-12-10-sia-phase-3-projektierung).
+
 ## Ausführungsplanung extern vergeben: Was gehört in die Leistungsbeschreibung?
 
 Gerade in SIA-Phase 51/52 bzw. LPH 5 entstehen Kapazitätsspitzen – und genau hier lohnt sich externe Unterstützung. Damit die Zusammenarbeit über die Grenze reibungslos läuft, sollten Sie diese Punkte schriftlich festhalten:
@@ -63,9 +65,9 @@ Typische Fehler, die wir in der Praxis sehen: Die Ausführungsplanung wird mit d
 
 ## Ändern sich die SIA-Phasen mit der LHO-Revision?
 
-Der SIA überarbeitet derzeit seine Leistungs- und Honorarordnungen SIA 102, 103, 105 und 108. Laut espazium lief die öffentliche Vernehmlassung vom 25. November 2024 bis 28. Februar 2025; die Freigabe durch die SIA-Delegierten war für den Herbst 2026 vorgesehen. Die bewährte Grundstruktur soll erhalten bleiben, die Leistungen sollen aber nicht mehr nur Disziplinen, sondern auch Funktionen zugeordnet werden.
+Der SIA überarbeitet derzeit seine Leistungs- und Honorarordnungen SIA 102, 103, 105 und 108. Laut espazium lief die öffentliche Vernehmlassung vom 25. November 2024 bis 28. Februar 2025; die Freigabe durch die SIA-Delegierten war ursprünglich für den Herbst 2026 vorgesehen. Die bewährte Grundstruktur soll erhalten bleiben, die Leistungen sollen aber nicht mehr nur Disziplinen, sondern auch Funktionen zugeordnet werden.
 
-Ob die revidierten Ordnungen inzwischen freigegeben sind und ab wann sie gelten, konnten wir bei Redaktionsschluss nicht verlässlich bestätigen. Prüfen Sie den aktuellen Stand direkt beim SIA und halten Sie im Vertrag fest, welche Ausgabe gilt. Wir aktualisieren diesen Beitrag, sobald gesicherte Informationen vorliegen.
+*Update Dezember 2026:* Laut architektenforum.ch (4.11.2026, korrigiert am 8.11.2026) haben die SIA-Delegierten bereits am 8. Mai 2026 beschlossen, die Freigabe der revidierten Ordnungen an der Delegiertenversammlung 2027 vorzunehmen; bis dahin gelten die Ausgaben 2020. Eine Bestätigung direkt auf der SIA-Website konnten wir nicht abrufen – prüfen Sie den aktuellen Stand beim SIA und halten Sie im Vertrag fest, welche Ausgabe gilt.
 
 ## Häufige Fragen
 
@@ -83,9 +85,9 @@ Ja. Häufig wird nur ein Teil von SIA 51/52 bzw. LPH 5 vergeben, etwa Fassadende
 
 ## Unser Fazit
 
-SIA-Phasen und HOAI-Leistungsphasen beschreiben ähnliche Arbeitsschritte, aber mit unterschiedlichem Takt. Der entscheidende Unterschied ist die Reihenfolge von Ausschreibung und Ausführungsplanung – und damit der Zeitdruck, unter dem in der Schweiz Werk- und Detailpläne entstehen. Wer Phasenbezug, Planliste, Bürostandard und Datenaustausch sauber festhält, vermeidet die meisten Missverständnisse zwischen Büros in Deutschland, Österreich und der Schweiz.
+SIA-Phasen und HOAI-Leistungsphasen beschreiben ähnliche Arbeitsschritte, aber mit unterschiedlichem Takt. Der entscheidende Unterschied ist die Reihenfolge von Ausschreibung und Ausführungsplanung – und damit der Zeitdruck, unter dem in der Schweiz Werk- und Detailpläne entstehen. Wer Phasenbezug, Planliste, Bürostandard und Datenaustausch sauber festhält, vermeidet die meisten Missverständnisse zwischen Büros in Deutschland, Österreich und der Schweiz. Welche Darstellungsregeln für Schweizer Pläne gelten, zeigen wir in [SIA 400 Planbearbeitung: Pläne richtig darstellen](/blog/2026-12-03-sia-400-planbearbeitung).
 
-Wenn in Ihrem Büro gerade das Ausführungsprojekt ansteht, senden Sie uns eine kurze Projektanfrage. Eine klar abgegrenzte erste Aufgabe aus einem laufenden Projekt – zum Beispiel ein Fassadendetail oder die Werkpläne eines Geschosses in Ihrem Archicad-Standard – ist ein risikoarmer Weg, die Zusammenarbeit zu testen. Unsere [Leistungspakete](/ueber-uns#pakete) finden Sie auf der Seite Über uns, Referenzen unter [Projekte](/projekte). Für Ihre Anfrage nutzen Sie bitte unser [Kontaktformular](/kontakt); nach Durchsicht Ihrer Unterlagen erhalten Sie ein verbindliches Angebot.
+Wenn in Ihrem Büro gerade das Ausführungsprojekt ansteht, senden Sie uns eine kurze Projektanfrage. Eine klar abgegrenzte erste Aufgabe aus einem laufenden Projekt – zum Beispiel ein Fassadendetail oder die Werkpläne eines Geschosses in Ihrem Archicad-Standard – ist ein risikoarmer Weg, die Zusammenarbeit zu testen. Unsere [Leistungspakete](/ueber-uns#pakete) finden Sie auf der Seite Über uns, Referenzen unter [Projekte](/projekte). Für Ihre Anfrage nutzen Sie bitte unser [Kontaktformular](/kontakt); nach Durchsicht Ihrer Unterlagen erhalten Sie ein verbindliches Angebot. Was wir im Ausführungsprojekt übernehmen, finden Sie auf der Seite [Ausführungsplanung extern vergeben](/leistungen/ausfuehrungsplanung).
 
 *Dieser Beitrag dient der allgemeinen Information und ersetzt keine Rechtsberatung.*
 
@@ -96,4 +98,5 @@ Wenn in Ihrem Büro gerade das Ausführungsprojekt ansteht, senden Sie uns eine 
 - [ETH Zürich: MAP – Der Navigator zum Bauprozess (PDF)](https://ethz.ch/content/dam/ethz/special-interest/arch/technology-in-architecture/arch-building-process-dam/documents/MAP_Artikel_Mai2019.pdf)
 - [Kanton Luzern: Planerhandbuch kantonale Hochbauten (PDF)](https://immobilien.lu.ch/-/media/Immobilien/Dokumente/Leistungen/Planen_Bauen/23_033_W_Planerhandbuch.pdf)
 - [espazium: Grundlage für qualitätsvolle Planungsprozesse – LHO-Revision (28.09.2025)](https://www.espazium.ch/de/aktuelles/lho-revision-102-103-104-105-108)
+- [architektenforum.ch: Planerhonorare 2026 (4.11.2026, korrigiert 8.11.2026)](https://www.architektenforum.ch/news/planerhonorare-2026-wo-die-schweiz-nach-dem-zuercher-streit-steht)
 - [law.ch: Normenwerk SIA](https://law.ch/lawinfo/architektenrecht/grundlagen/normenwerk-sia/)

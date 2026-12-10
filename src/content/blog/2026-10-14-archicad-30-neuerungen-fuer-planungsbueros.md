@@ -1,13 +1,17 @@
 ---
-title: Archicad 30 – was die neue Version für Planungsbüros bringt
+title: Archicad 30 Neuerungen: Was die neue Version für Planungsbüros bringt
 date: 2026-10-14
-excerpt: Graphisoft hat Archicad 30 vorgestellt. Wir haben uns angesehen, welche Neuerungen bei IFC, Dokumentation, Teamwork und KI für die tägliche Ausführungsplanung wirklich zählen – und wo man genauer hinschauen sollte.
+excerpt: Archicad 30 Neuerungen im Überblick: was sich bei IFC, Dokumentation, Teamwork und KI ändert, wann die Version erscheint und was für die tägliche Ausführungsplanung wirklich zählt.
 tags: Archicad, BIM, IFC, OpenBIM
 ---
 
-Jedes Jahr im Herbst stellt Graphisoft eine neue Archicad-Generation vor – und jedes Jahr stellt sich in den Büros dieselbe Frage: Lohnt sich der Umstieg mitten im laufenden Projekt? Mit **Archicad 30** ist es wieder so weit. Graphisoft hatte die Hauptversion für Anfang Oktober 2026 angekündigt, am 13. Oktober folgte die weltweite Online-Präsentation „Ignite“. Wann die lokalisierten Versionen für Deutschland, Österreich und die Schweiz im Einzelnen bereitstehen, sollten Büros bei ihrem Händler bzw. Graphisoft-Partner erfragen – die Angaben dazu sind derzeit nicht überall einheitlich.
+Jedes Jahr im Herbst stellt Graphisoft eine neue Archicad-Generation vor – und jedes Jahr stellt sich in den Büros dieselbe Frage: Lohnt sich der Umstieg mitten im laufenden Projekt? Mit **Archicad 30** ist es wieder so weit. In diesem Beitrag fassen wir die **Archicad 30 Neuerungen** zusammen, die für Planungsbüros im Alltag zählen.
 
 Wir arbeiten täglich in Archicad und BIMcloud an Ausführungs- und Detailplanungen für Büros im DACH-Raum. Deshalb schauen wir weniger auf die Schlagzeilen als auf die Frage: Was ändert sich im Projektalltag?
+
+## Wann kommt Archicad 30? Release und Verfügbarkeit
+
+Graphisoft hatte die Hauptversion für Anfang Oktober 2026 angekündigt, am 13. Oktober folgte die weltweite Online-Präsentation „Ignite“. Wann die lokalisierten Versionen für Deutschland, Österreich und die Schweiz im Einzelnen bereitstehen, sollten Büros bei ihrem Händler bzw. Graphisoft-Partner erfragen – die Angaben dazu waren bei Redaktionsschluss nicht überall einheitlich. Den offiziellen Zeitplan veröffentlicht Graphisoft in seiner Community (siehe Quellen).
 
 ## IFC: Zonen und Bereiche sauber übergeben
 
@@ -57,7 +61,7 @@ Unsere Empfehlung für den Umstieg:
 
 ## Unser Fazit
 
-Archicad 30 ist keine Revolution, sondern ein solides Arbeitsupdate mit einer klaren Botschaft: bessere Daten, bessere Ordnung, mehr Anbindung an KI. Für die Zusammenarbeit über IFC ist die Abbildung von Zonen als IfcSpatialZone der spannendste Schritt. Wir testen die neue Version derzeit in unseren eigenen Vorlagen und unterstützen Büros gern beim Übergang – von der Template-Anpassung bis zur IFC-Abstimmung mit Fachplanern. Wie der IFC-Export konkret aussieht, lesen Sie in [Archicad 30 IFC-Export: Zonen als IfcSpatialZone übergeben](/blog/2026-10-27-archicad-30-ifc-export-fachplaner), wie der Wechsel von Vorlage und Teamwork-Projekten gelingt, in [Umstieg auf Archicad 30: Projekte und Vorlage migrieren](/blog/2026-10-29-umstieg-auf-archicad-30). Anfragen gern über das [Kontaktformular](/kontakt).
+Archicad 30 ist keine Revolution, sondern ein solides Arbeitsupdate mit einer klaren Botschaft: bessere Daten, bessere Ordnung, mehr Anbindung an KI. Für die Zusammenarbeit über IFC ist die Abbildung von Zonen als IfcSpatialZone der spannendste Schritt. Wir testen die neue Version derzeit in unseren eigenen Vorlagen und unterstützen Büros gern beim Übergang – von der Template-Anpassung bis zur IFC-Abstimmung mit Fachplanern. Wie der IFC-Export konkret aussieht, lesen Sie in [Archicad 30 IFC-Export: Zonen als IfcSpatialZone übergeben](/blog/2026-10-27-archicad-30-ifc-export-fachplaner), wie der Wechsel von Vorlage und Teamwork-Projekten gelingt, in [Umstieg auf Archicad 30: Projekte und Vorlage migrieren](/blog/2026-10-29-umstieg-auf-archicad-30). Anfragen gern über das [Kontaktformular](/kontakt). Was wir beim Umstieg konkret übernehmen, finden Sie auf der Seite [BIM- und IFC-Koordination](/leistungen/bim-ifc-koordination).
 
 ### Quellen
 
