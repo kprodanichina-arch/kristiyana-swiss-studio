@@ -1,7 +1,7 @@
 ---
 title: Swiss Building Permit Drawings: Scales, Colours, Checklist
 date: 2026-12-10
-excerpt: Swiss building permit drawings explained for foreign practices: which scales, red-yellow-black colours and title block details authorities expect – with a checklist.
+excerpt: Swiss building permit drawings for foreign practices: the scales, red-yellow-black colours and title block details authorities expect, plus a checklist.
 tags: SIA, Switzerland, Building Permit, SIA 400, Archicad
 ---
 **Swiss building permit drawings** follow rules that surprise many practices coming from the UK, Germany or elsewhere: colour-coded alterations, signed title blocks and local checklists that differ from one canton – sometimes one document – to the next. This article explains what Swiss authorities typically expect in a building application (*Baugesuch*), where the SIA 400 standard fits in, and how to set up your drawing set in Archicad so it goes through without queries.
