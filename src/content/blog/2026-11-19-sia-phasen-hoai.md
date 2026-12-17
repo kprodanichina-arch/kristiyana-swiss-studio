@@ -34,7 +34,7 @@ Eine exakte 1:1-Übersetzung gibt es nicht, weil Inhalte und Zuschnitte untersch
 - **SIA 51 Ausführungsprojekt** (und die Fortschreibung der Pläne in 52) ≈ LPH 5 Ausführungsplanung
 - **SIA 52 Ausführung und 53 Inbetriebnahme, Abschluss** ≈ LPH 8 Objektüberwachung, teilweise LPH 9
 
-Wichtig: Diese Zuordnung ist eine Arbeitshilfe, keine Norm. Welche Leistungen geschuldet sind, ergibt sich immer aus dem Vertrag und der vereinbarten Leistungsbeschreibung.
+Wichtig: Diese Zuordnung ist eine Arbeitshilfe, keine Norm. Welche Leistungen geschuldet sind, ergibt sich immer aus dem Vertrag und der vereinbarten Leistungsbeschreibung. Welche Flächenkennwerte in Vorprojekt und Bauprojekt dazugehören, erklären wir in [SIA 416 Flächen: GF, NGF, HNF richtig zuordnen](/blog/2026-12-17-sia-416-flaechen).
 
 ## Warum ist das Ausführungsprojekt in der Schweiz anders getaktet?
 
