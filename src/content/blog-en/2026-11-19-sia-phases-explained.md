@@ -33,7 +33,7 @@ There is no exact one-to-one match, because each framework cuts the work differe
 - **SIA 52 / 53** ≈ RIBA Stages 5–6 (Manufacturing and Construction, Handover) ≈ HOAI LPH 8
 - **SIA phase 6** ≈ RIBA Stage 7 Use, partly HOAI LPH 9
 
-Treat this as a translation aid, not a standard. What you actually owe is defined by your contract and its scope of services.
+Treat this as a translation aid, not a standard. What you actually owe is defined by your contract and its scope of services. What a complete RIBA Stage 4 package should contain is covered in our [RIBA Stage 4 Drawings Checklist for Architects](/en/blog/2026-12-17-riba-stage-4-drawings-checklist).
 
 ## Why does SIA phase 51 come after the tender?
 
