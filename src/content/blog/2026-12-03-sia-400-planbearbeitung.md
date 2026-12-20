@@ -6,7 +6,7 @@ tags: SIA 400, Schweiz, Baugesuch, Archicad, Planbearbeitung
 ---
 Die **SIA 400 Planbearbeitung im Hochbau** ist in der Schweiz die gemeinsame Sprache für Baupläne – vom Baugesuch bis zum Ausführungsprojekt. In diesem Beitrag zeigen wir, was die Norm tatsächlich regelt, welche Anforderungen Kantone und Städte zusätzlich stellen und wie ein Büro – auch eines aus Deutschland oder Österreich – seine Pläne in Archicad so aufsetzt, dass sie ohne Rückfragen durchgehen.
 
-Gerade für Büros, die neu in der Schweiz planen oder mit externen Partnern zusammenarbeiten, ist das kein Detail: Ein Baugesuch mit falscher Farbdarstellung oder fehlenden Angaben im Plankopf kostet Zeit, und Werkpläne ohne gemeinsame Darstellungsregeln führen auf der Baustelle zu Rückfragen.
+Gerade für Büros, die neu in der Schweiz planen oder mit externen Partnern zusammenarbeiten, ist das kein Detail: Ein Baugesuch mit falscher Farbdarstellung oder fehlenden Angaben im Plankopf kostet Zeit, und Werkpläne ohne gemeinsame Darstellungsregeln führen auf der Baustelle zu Rückfragen. Wenn Sie Werk- und Detailpläne für ein Schweizer Projekt nach SIA 400 extern erstellen lassen möchten, finden Sie unser Angebot auf der Seite [Ausführungsplanung für Architekturbüros](/leistungen/ausfuehrungsplanung).
 
 ## Was regelt die SIA 400 – und was nicht?
 
@@ -17,7 +17,7 @@ Laut Geltungsbereich gilt die Norm in erster Linie für den Hochbau und richtet 
 - **Organisation der Planbearbeitung:** Darstellungsregeln, Planinhalt, Planverzeichnis, Planaustausch und Qualitätssicherung. Dieser Teil versteht sich als Empfehlung.
 - **Technische Hilfsmittel (Anhang B):** Konventionen zu Plänen, Schriften, Linien, Raster und Koordinaten, Massen und Koten, Bezeichnungen und Sinnbildern, Darstellung von Bauteilen und Aussparungen sowie ein Kapitel zur Planbearbeitung mit CAD. Hinzu kommen Planpakete für Architekt, Bauingenieur und Gebäudetechnik (Anhang A) und Anwendungsbeispiele (Anhang C).
 
-Was die SIA 400 nicht ist: eine BIM-Richtlinie. Sie beschreibt, wie Pläne aussehen und ausgetauscht werden sollen, nicht wie ein Modell aufgebaut oder per IFC übergeben wird. Aussagen im Netz über «neue SIA-Anforderungen 2026» an CAD- und BIM-Pläne sollten Sie deshalb kritisch lesen, wenn keine Norm und keine Ausgabe genannt wird.
+Was die SIA 400 nicht ist: eine BIM-Richtlinie. Sie beschreibt, wie Pläne aussehen und ausgetauscht werden sollen, nicht wie ein Modell aufgebaut oder per IFC übergeben wird. Aussagen im Netz über «neue SIA-Anforderungen 2026» an CAD- und BIM-Pläne sollten Sie deshalb kritisch lesen, wenn keine Norm und keine Ausgabe genannt wird. Wie Flächen nach SIA 416 zugeordnet werden, zeigen wir in [SIA 416 Flächen: GF, NGF, HNF richtig zuordnen](/blog/2026-12-17-sia-416-flaechen).
 
 ## Welche Farben gelten im Baugesuch: rot, gelb, schwarz?
 
