@@ -31,7 +31,7 @@ Graphisoft's own checklist is long. In practice, these are the parts that matter
 - **Favourites** – walls, slabs, beams and other elements in your standard build-ups.
 - **Schedules and publisher sets** – so issuing drawings and PDFs works the same way on every project.
 - **IFC translators** – export settings agreed with your regular consultants. How to set them up is covered in our article [IFC Export Archicad: Settings, Checks and Common Errors](/en/blog/2026-12-03-ifc-export-archicad).
-- **Teamwork settings** – predefined roles if you work in Teamwork on BIMcloud.
+- **Teamwork settings** – predefined roles if you work in Teamwork on BIMcloud. How to give outside partners access to those projects is covered in [BIMcloud External Collaboration: Guests, Licences, Roles](/en/blog/2026-12-24-bimcloud-external-collaboration).
 
 ## In which order should you build an Archicad template?
 
