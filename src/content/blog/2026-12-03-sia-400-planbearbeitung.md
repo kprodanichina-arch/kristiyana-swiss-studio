@@ -43,7 +43,7 @@ Archicad bringt die wichtigsten Werkzeuge mit. Entscheidend ist, sie einmal saub
 
 **Linien, Schriften und Schraffuren.** Stifte, Linientypen und Schraffuren der Vorlage sollten zu den Konventionen aus Anhang B passen und für jeden Massstab (1:100, 1:50, Details 1:20 bis 1:5) eigene Stiftsätze haben.
 
-**Plankopf und Planverzeichnis.** Ein Plankopf mit Autotexten für Projektadresse, Plannummer, Massstab, Datum und Index spart Fehler. Das Planverzeichnis entsteht am besten direkt aus dem Layoutbuch.
+**Plankopf und Planverzeichnis.** Ein Plankopf mit Autotexten für Projektadresse, Plannummer, Massstab, Datum und Index spart Fehler. Das Planverzeichnis entsteht am besten direkt aus dem Layoutbuch. Was Werkpläne im Ausführungsprojekt darüber hinaus enthalten müssen, zeigen wir in [Werkplanung Schweiz: Was Werkpläne enthalten müssen](/blog/2026-12-24-werkplanung-schweiz).
 
 **Planaustausch.** Für Fachplaner werden Pläne meist als PDF und DWG ausgetauscht, das Modell als IFC. Wie Sie den IFC-Export testen, zeigen wir in [Archicad 30 IFC-Export: Zonen als IfcSpatialZone übergeben](/blog/2026-10-27-archicad-30-ifc-export-fachplaner).
 
