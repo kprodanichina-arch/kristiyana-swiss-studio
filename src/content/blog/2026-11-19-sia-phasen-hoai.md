@@ -46,7 +46,7 @@ Für die Ausführungsplanung hat das drei Folgen:
 
 - **Weniger Vorlauf:** Werk- und Detailpläne entstehen in der Schweiz oft kurz vor oder parallel zum Baubeginn. Ein Planlieferterminplan ist deshalb Pflicht, nicht Kür.
 - **Mehr Schnittstellen:** Angaben der Unternehmer (Systeme, Fabrikate, Montagepläne) fliessen direkt in die Pläne ein. Die Planung muss diese Informationen sauber übernehmen und Änderungen nachvollziehbar dokumentieren.
-- **Andere Begriffe:** «Werkplanung», «Ausführungsplanung» und «Ausführungsprojekt» werden teils synonym verwendet. Klären Sie, ob Detailpläne im Massstab 1:20 bis 1:1 dazugehören. In der HOAI nennt Anlage 10 für Gebäude ausdrücklich Ausführungs-, Detail- und Konstruktionszeichnungen, zum Beispiel im Massstab 1:50 bis 1:1.
+- **Andere Begriffe:** «Werkplanung», «Ausführungsplanung» und «Ausführungsprojekt» werden teils synonym verwendet. Klären Sie, ob Detailpläne im Massstab 1:20 bis 1:1 dazugehören. In der HOAI nennt Anlage 10 für Gebäude ausdrücklich Ausführungs-, Detail- und Konstruktionszeichnungen, zum Beispiel im Massstab 1:50 bis 1:1. Was Werkpläne in der Schweiz konkret enthalten, beschreiben wir in [Werkplanung Schweiz: Was Werkpläne enthalten müssen](/blog/2026-12-24-werkplanung-schweiz).
 
 ## Ausführungsplanung extern vergeben: Was gehört in die Leistungsbeschreibung?
 

@@ -7,7 +7,7 @@ tags: Archicad, BIM, IFC, OpenBIM
 
 Jedes Jahr im Herbst stellt Graphisoft eine neue Archicad-Generation vor – und jedes Jahr stellt sich in den Büros dieselbe Frage: Lohnt sich der Umstieg mitten im laufenden Projekt? Mit **Archicad 30** ist es wieder so weit. In diesem Beitrag fassen wir die **Archicad 30 Neuerungen** zusammen, die für Planungsbüros im Alltag zählen.
 
-Wir arbeiten täglich in Archicad und BIMcloud an Ausführungs- und Detailplanungen für Büros im DACH-Raum. Deshalb schauen wir weniger auf die Schlagzeilen als auf die Frage: Was ändert sich im Projektalltag?
+Wir arbeiten täglich in Archicad und BIMcloud an Ausführungs- und Detailplanungen für Büros im DACH-Raum. Deshalb schauen wir weniger auf die Schlagzeilen als auf die Frage: Was ändert sich im Projektalltag? Wenn Sie beim Wechsel Unterstützung für Bürovorlage, Teamwork oder den IFC-Austausch mit Fachplanern brauchen, finden Sie unser Angebot auf der Seite [BIM- und IFC-Koordination für Archicad-Büros](/leistungen/bim-ifc-koordination).
 
 ## Wann kommt Archicad 30? Release und Verfügbarkeit
 
