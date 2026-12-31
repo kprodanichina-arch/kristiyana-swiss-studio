@@ -1,7 +1,7 @@
 ---
-title: Scan to BIM: So entsteht ein brauchbares Bestandsmodell
+title: Punktwolke in BIM-Modell umwandeln: Ablauf und Detailgrad
 date: 2026-11-26
-excerpt: Scan to BIM für Planungsbüros: wie aus der Punktwolke ein Bestandsmodell in Archicad wird, welcher Detaillierungsgrad reicht und was Sie vorab festlegen.
+excerpt: Punktwolke in BIM-Modell umwandeln: wie aus dem Laserscan ein Archicad-Modell wird, welcher Detailgrad reicht und was Planungsbüros vorab festlegen.
 tags: Scan-to-BIM, Bestandsmodell, Archicad, Bauen im Bestand, Punktwolke
 ---
 **Scan to BIM** heisst: Aus einem Laserscan des Gebäudes entsteht ein **Bestandsmodell**, auf dem Ihr Büro direkt weiterplanen kann. In diesem Beitrag zeigen wir, wie der Weg von der Punktwolke zum Archicad-Modell praktisch abläuft, welchen Detaillierungsgrad Sie wirklich brauchen und welche Punkte Sie vor der Vergabe festlegen sollten, damit das Modell im Projekt auch funktioniert.
