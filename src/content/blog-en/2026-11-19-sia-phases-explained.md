@@ -56,7 +56,7 @@ SIA phase 51/52 is where workload peaks – and where external support pays off.
 1. **Phase reference in both systems:** for example "SIA sub-phase 51 (broadly RIBA Stage 4 / HOAI LPH 5)", so everyone means the same thing.
 2. **Drawing list:** which plans, sections, elevations, details and façade drawings, at which scale and in which order.
 3. **Inputs:** Bauprojekt, permit conditions, award results, contractor information, consultant models.
-4. **Drawing standards:** title blocks, layers, pens, dimensioning. In Switzerland, SIA 400 "Planbearbeitung im Hochbau" is often the reference – or your own office standard.
+4. **Drawing standards:** title blocks, layers, pens, dimensioning. In Switzerland, SIA 400 "Planbearbeitung im Hochbau" is often the reference – or your own office standard. For area schedules, agree the SIA 416 definitions – see [SIA 416 Floor Areas Explained for UK and International Teams](/en/blog/2026-12-31-sia-416-floor-areas).
 5. **Data exchange:** native Archicad files (PLN), Teamwork via BIMcloud, or IFC for consultants – plus PDF drawings as the issued set.
 6. **Review and release:** who checks drawings, who releases shop drawings, how revisions are marked.
 
