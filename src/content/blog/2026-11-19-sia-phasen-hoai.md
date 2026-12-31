@@ -7,7 +7,7 @@ tags: SIA, HOAI, Ausführungsplanung, Schweiz, Zusammenarbeit
 
 Wer Projekte in der Schweiz und in Deutschland bearbeitet, arbeitet mit zwei Phasenmodellen: den SIA-Phasen nach SIA 112 und den HOAI-Leistungsphasen. In diesem Beitrag zeigen wir, wie sich die SIA-Phasen und die HOAI-Leistungsphasen zuordnen lassen, wo der wichtigste Unterschied liegt – die Reihenfolge von Ausschreibung und Ausführungsplanung – und was Sie bei Leistungsbeschreibung und Übergabe der Ausführungsplanung beachten sollten.
 
-Wir arbeiten für Büros in Deutschland, Österreich und der Schweiz und erleben regelmässig, dass «LPH 5» und «Phase 51» im Gespräch gleichgesetzt werden. Das ist als Faustregel brauchbar, im Vertrag und im Terminplan aber zu ungenau.
+Wir arbeiten für Büros in Deutschland, Österreich und der Schweiz und erleben regelmässig, dass «LPH 5» und «Phase 51» im Gespräch gleichgesetzt werden. Das ist als Faustregel brauchbar, im Vertrag und im Terminplan aber zu ungenau. Wie Einreich- und Ausführungsplanung in österreichischen Projekten zusammenhängen, zeigen wir in [Einreichplanung Ausführungsplanung: Was ist der Unterschied?](/blog/2026-12-31-einreichplanung-ausfuehrungsplanung-unterschied).
 
 ## Was sind die SIA-Phasen?
 

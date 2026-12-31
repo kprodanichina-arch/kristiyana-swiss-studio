@@ -295,7 +295,7 @@ export const SERVICE_PAGES: Record<string, ServicePageContent> = {
     related: [
       {
         href: "/blog/2026-11-26-scan-to-bim-bestandsmodell",
-        title: "Scan to BIM: So entsteht ein brauchbares Bestandsmodell",
+        title: "Punktwolke in BIM-Modell umwandeln: Ablauf und Detailgrad",
       },
       {
         href: "/blog/2026-10-21-umbau-im-bestand-genehmigungen-steigen",
